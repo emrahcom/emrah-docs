@@ -76,4 +76,4 @@ opusTranscriberProxy:
   #extraEnvs: {}
   extraEnvs:
     PROVIDERS_PRIORITY: "mistral"
-    #MISTRAL_MODEL: "voxtral-mini-transcribe-realtime-3"
+    MISTRAL_MODEL: "voxtral-mini-transcribe-realtime-3"
