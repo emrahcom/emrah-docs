@@ -77,4 +77,5 @@ opusTranscriberProxy:
   extraEnvs:
     PROVIDERS_PRIORITY: "deepgram"
     #DEEPGRAM_MODEL: "nova-2"
+    DEEPGRAM_MODEL: "nova-3"
     #DEEPGRAM_LANGUAGE: "multi"
